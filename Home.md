@@ -1,9 +1,9 @@
 # Triviacalypse wiki
 
-Welcome to the triviacalypse wiki!
+Welcome to the Triviacalypse wiki!
 
-## Questions
+## Question connectors
 
 List of API providers:
 
-- [Open Trivia database](../Open-Trivia-Database)
+- [Open Trivia database](./Open-Trivia-Database)
